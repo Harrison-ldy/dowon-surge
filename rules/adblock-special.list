@@ -712,10 +712,10 @@
 # Source: YousList https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_15.txt
 # Source: Dowon Kakao/Daum 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/for%20kk.txt
 # Source: Dowon 中国 App 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/FOR%20CN.txt
-# Source-block-counts: {"adguard": 195402, "anti-ad": 101988, "china": 21, "kakao": 41, "ko": 387, "personal": 33, "youslist": 623}
-# Bundle-SHA256: 756678f066e5849728d13f001b8ce7f50554d347b3e5cd104f4b0a4254d1a0fa
-# Combined-rules: 220514
-# Rules: 741
+# Source-block-counts: {"adguard": 195771, "anti-ad": 99960, "china": 21, "kakao": 41, "ko": 387, "personal": 33, "youslist": 623}
+# Bundle-SHA256: a1a6991a99850776db8e5789c72582ae24144c455a00d418e4d7d3f7d4886304
+# Combined-rules: 220831
+# Rules: 738
 AND,((DOMAIN-SUFFIX,2o7.net),(NOT,((DOMAIN-SUFFIX,citiintl.122.2o7.net))))
 AND,((DOMAIN-SUFFIX,a8.net),(NOT,((DOMAIN-SUFFIX,px.a8.net))))
 AND,((DOMAIN-SUFFIX,adjust.com),(NOT,((OR,((DOMAIN-SUFFIX,app.adjust.com),(DOMAIN-SUFFIX,go.adjust.com))))))
@@ -1254,7 +1254,6 @@ OR,((DOMAIN-WILDCARD,*.gg*.miguvideo.com),(DOMAIN-WILDCARD,gg*.miguvideo.com))
 OR,((DOMAIN-WILDCARD,*.gscounters.*.gigya.com),(DOMAIN-WILDCARD,gscounters.*.gigya.com))
 OR,((DOMAIN-WILDCARD,*.h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net),(DOMAIN-WILDCARD,h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net))
 OR,((DOMAIN-WILDCARD,*.hba*.hepsiburada.com),(DOMAIN-WILDCARD,hba*.hepsiburada.com))
-OR,((DOMAIN-WILDCARD,*.hhba0*kdh.com),(DOMAIN-WILDCARD,hhba0*kdh.com))
 OR,((DOMAIN-WILDCARD,*.hn-ping*.hashnode.com),(DOMAIN-WILDCARD,hn-ping*.hashnode.com))
 OR,((DOMAIN-WILDCARD,*.host*.carl-ras.dk),(DOMAIN-WILDCARD,host*.carl-ras.dk))
 OR,((DOMAIN-WILDCARD,*.host*.ncoi.nl),(DOMAIN-WILDCARD,host*.ncoi.nl))
@@ -1450,9 +1449,7 @@ OR,((DOMAIN-WILDCARD,*.vs*.gzcu.u3.ucweb.com),(DOMAIN-WILDCARD,vs*.gzcu.u3.ucweb
 OR,((DOMAIN-WILDCARD,*.w*statistics.info),(DOMAIN-WILDCARD,w*statistics.info))
 OR,((DOMAIN-WILDCARD,*.www.fuze-hill*.xyz),(DOMAIN-WILDCARD,www.fuze-hill*.xyz))
 OR,((DOMAIN-WILDCARD,*.www.fuze-sea*.xyz),(DOMAIN-WILDCARD,www.fuze-sea*.xyz))
-OR,((DOMAIN-WILDCARD,*.xdyn0*jy.com),(DOMAIN-WILDCARD,xdyn0*jy.com))
 OR,((DOMAIN-WILDCARD,*.xlog*-*.tiktokv.com),(DOMAIN-WILDCARD,xlog*-*.tiktokv.com))
-OR,((DOMAIN-WILDCARD,*.xscp0*xq.com),(DOMAIN-WILDCARD,xscp0*xq.com))
 OR,((DOMAIN-WILDCARD,*.ya*.dwstatic.com),(DOMAIN-WILDCARD,ya*.dwstatic.com))
 OR,((DOMAIN-WILDCARD,*.ysdm*.ys137.com.cn),(DOMAIN-WILDCARD,ysdm*.ys137.com.cn))
 OR,((DOMAIN-WILDCARD,*.zbb.bbb.*.pics),(DOMAIN-WILDCARD,zbb.bbb.*.pics))
