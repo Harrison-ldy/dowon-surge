@@ -712,9 +712,9 @@
 # Source: YousList https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_15.txt
 # Source: Dowon Kakao/Daum 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/for%20kk.txt
 # Source: Dowon 中国 App 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/FOR%20CN.txt
-# Source-block-counts: {"adguard": 199714, "anti-ad": 100620, "china": 21, "kakao": 41, "ko": 388, "personal": 33, "youslist": 623}
-# Bundle-SHA256: adccd8d4d25e1a8b5033c29eba219e7aadb2ae0116dd2959f97648389ec31c56
-# Combined-rules: 224888
+# Source-block-counts: {"adguard": 200092, "anti-ad": 100620, "china": 21, "kakao": 41, "ko": 388, "personal": 33, "youslist": 623}
+# Bundle-SHA256: 6373d8d94a299d80335800bde5cd4834bc88495a0daf22929704f3f873493931
+# Combined-rules: 225266
 # Rules: 738
 AND,((DOMAIN-SUFFIX,2o7.net),(NOT,((DOMAIN-SUFFIX,citiintl.122.2o7.net))))
 AND,((DOMAIN-SUFFIX,a8.net),(NOT,((DOMAIN-SUFFIX,px.a8.net))))
