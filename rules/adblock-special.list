@@ -712,10 +712,10 @@
 # Source: YousList https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_15.txt
 # Source: Dowon Kakao/Daum 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/for%20kk.txt
 # Source: Dowon 中国 App 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/FOR%20CN.txt
-# Source-block-counts: {"adguard": 202816, "anti-ad": 102949, "china": 21, "kakao": 41, "ko": 389, "personal": 33, "youslist": 623}
-# Bundle-SHA256: 800a42fe1aa702070e2a64ba79cab521471ee4053c6aca8363ff2e1890e69542
-# Combined-rules: 228073
-# Rules: 739
+# Source-block-counts: {"adguard": 203160, "anti-ad": 102949, "china": 21, "kakao": 41, "ko": 389, "personal": 33, "youslist": 623}
+# Bundle-SHA256: bdb8d892d6a1e0da16e078d8bb2a593c98ee098d76d4b1b1eba0e3eff078a1ff
+# Combined-rules: 228404
+# Rules: 740
 AND,((DOMAIN-SUFFIX,2o7.net),(NOT,((DOMAIN-SUFFIX,citiintl.122.2o7.net))))
 AND,((DOMAIN-SUFFIX,a8.net),(NOT,((DOMAIN-SUFFIX,px.a8.net))))
 AND,((DOMAIN-SUFFIX,adjust.com),(NOT,((OR,((DOMAIN-SUFFIX,app.adjust.com),(DOMAIN-SUFFIX,go.adjust.com))))))
@@ -1446,6 +1446,7 @@ OR,((DOMAIN-WILDCARD,*.util-*.simply-hentai.com),(DOMAIN-WILDCARD,util-*.simply-
 OR,((DOMAIN-WILDCARD,*.v*-ad.video.yximgs.com),(DOMAIN-WILDCARD,v*-ad.video.yximgs.com))
 OR,((DOMAIN-WILDCARD,*.v*.sitecounter.site),(DOMAIN-WILDCARD,v*.sitecounter.site))
 OR,((DOMAIN-WILDCARD,*.v.tzbox*.xyz),(DOMAIN-WILDCARD,v.tzbox*.xyz))
+OR,((DOMAIN-WILDCARD,*.vitals-prod-*.run.app),(DOMAIN-WILDCARD,vitals-prod-*.run.app))
 OR,((DOMAIN-WILDCARD,*.vs*.gzcu.u3.ucweb.com),(DOMAIN-WILDCARD,vs*.gzcu.u3.ucweb.com))
 OR,((DOMAIN-WILDCARD,*.w*statistics.info),(DOMAIN-WILDCARD,w*statistics.info))
 OR,((DOMAIN-WILDCARD,*.www.fuze-hill*.xyz),(DOMAIN-WILDCARD,www.fuze-hill*.xyz))
