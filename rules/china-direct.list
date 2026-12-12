@@ -1,7 +1,7 @@
 # Dowon Surge | Mainland China vendor-only DIRECT whitelist
 # 2026-11-21 v1.4 | 463 rules: 460 DOMAIN-SUFFIX + 3 DOMAIN
 # Mainland China-operated vendors/institutions only; omit overseas/HK/TW providers and uncertain ownership.
-# This is a Surge RULE-SET: NO policy names here; main config specifies DIRECT and Host server:system.
+# This is a Surge RULE-SET: NO policy names here; the main configuration specifies DIRECT.
 # Match behavior: DOMAIN matches the exact host; DOMAIN-SUFFIX includes the domain and all subdomains. Rule entries are manually reviewed, NOT auto-imported from upstream.
 # NOTE: annotations marked '待复核' are service-level metadata needing extra research, NOT proof of ownership.
 
