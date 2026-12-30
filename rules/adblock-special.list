@@ -712,10 +712,10 @@
 # Source: YousList https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_15.txt
 # Source: Dowon Kakao/Daum 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/for%20kk.txt
 # Source: Dowon 中国 App 补充 https://raw.githubusercontent.com/Harrison-ldy/dowon-dns-for-ad/refs/heads/main/FOR%20CN.txt
-# Source-block-counts: {"adguard": 211719, "anti-ad": 106652, "china": 22, "kakao": 41, "ko": 390, "personal": 33, "youslist": 623}
-# Bundle-SHA256: 72dc7392250fe086d256d4e1a7154004ea5a097783ece13f44dff64c417676ea
-# Combined-rules: 237368
-# Rules: 742
+# Source-block-counts: {"adguard": 212100, "anti-ad": 106652, "china": 22, "kakao": 41, "ko": 390, "personal": 33, "youslist": 623}
+# Bundle-SHA256: 67fb127cd6de7150c09a5eb5d35407d5bdd5b6fe19c493232dbfcd307cbd0c8a
+# Combined-rules: 237722
+# Rules: 743
 AND,((DOMAIN-SUFFIX,2o7.net),(NOT,((DOMAIN-SUFFIX,citiintl.122.2o7.net))))
 AND,((DOMAIN-SUFFIX,a8.net),(NOT,((DOMAIN-SUFFIX,px.a8.net))))
 AND,((DOMAIN-SUFFIX,adjust.com),(NOT,((OR,((DOMAIN-SUFFIX,app.adjust.com),(DOMAIN-SUFFIX,go.adjust.com))))))
@@ -1422,6 +1422,7 @@ OR,((DOMAIN-WILDCARD,*.tnc-va*.capcutapi.com),(DOMAIN-WILDCARD,tnc-va*.capcutapi
 OR,((DOMAIN-WILDCARD,*.tnc16-*.byteoversea.com),(DOMAIN-WILDCARD,tnc16-*.byteoversea.com))
 OR,((DOMAIN-WILDCARD,*.tnc16-*.hypic.com),(DOMAIN-WILDCARD,tnc16-*.hypic.com))
 OR,((DOMAIN-WILDCARD,*.tr.*.espmp-*fr.net),(DOMAIN-WILDCARD,tr.*.espmp-*fr.net))
+OR,((DOMAIN-WILDCARD,*.tra-*.free-reels.com),(DOMAIN-WILDCARD,tra-*.free-reels.com))
 OR,((DOMAIN-WILDCARD,*.trace-*.free-reels.com),(DOMAIN-WILDCARD,trace-*.free-reels.com))
 OR,((DOMAIN-WILDCARD,*.trace-*.hungrypanda.co),(DOMAIN-WILDCARD,trace-*.hungrypanda.co))
 OR,((DOMAIN-WILDCARD,*.track-*.hungrypanda.co),(DOMAIN-WILDCARD,track-*.hungrypanda.co))
